@@ -13,6 +13,7 @@ pythonnet
 pygubu
 requests
 pandas
+openpyxl
 numpy
 scipy
 
@@ -28,3 +29,4 @@ sounddevice
 #
 # requirements not mentioned in the documents above:
 #
+pyocr

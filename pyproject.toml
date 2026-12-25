@@ -18,11 +18,13 @@ dependencies = [
     "pygubu",
     "requests",
     "pandas",
+    "openpyxl",
     "numpy",
     "scipy",
     "pygame",
     "paho-mqtt",
     "gitpython",
+    "pyocr",
     "plyer",
     "sounddevice",
     # Web ブラウザ版の画面(python Window.py --ui web)
